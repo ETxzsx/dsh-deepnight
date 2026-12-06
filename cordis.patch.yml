@@ -1,0 +1,6 @@
+# dsh-deepnight bundle patch: 把 DeepNight 深色皮肤插入 desktop profile。
+# host 半为空壳；客户端半（lib/client.js）向页面注入主题样式并锁定深色属性。
+
+- insert:
+    - id: deepnight
+      name: 'dsh-deepnight'

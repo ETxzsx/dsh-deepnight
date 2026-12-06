@@ -1,0 +1,36 @@
+{
+  "name": "dsh-deepnight",
+  "version": "1.0.0",
+  "private": true,
+  "description": "DeepNight 深色皮肤：为 DSH Desktop 提供蓝黑夜间主题（深空底色 + 蓝紫高光 + 冷色文字）",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": {
+      "default": "./lib/index.js"
+    },
+    "./client": {
+      "default": "./lib/client.js"
+    },
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": []
+    }
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "*"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ETxzsx/dsh-deepnight.git"
+  },
+  "homepage": "https://github.com/ETxzsx/dsh-deepnight#readme"
+}
